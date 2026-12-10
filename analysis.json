@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:11:44.584422+00:00",
+  "updatedAt": "2026-12-10T13:35:30.490455+00:00",
   "settings": {
     "mainMarket": "Maç Toplam Alt/Üst",
     "analysisPurpose": "Mevcut ana tahminlerin başarı ve hata analizi",
@@ -7,13 +7,13 @@
     "secondaryMarketsExcluded": true
   },
   "overall": {
-    "total": 664,
-    "completed": 664,
-    "successful": 313,
+    "total": 666,
+    "completed": 666,
+    "successful": 315,
     "failed": 351,
     "push": 0,
-    "successRate": 47.14,
-    "averageError": 15.94
+    "successRate": 47.3,
+    "averageError": 14.93
   },
   "leagues": {
     "EuroLeague": {
@@ -35,24 +35,24 @@
       "averageError": 15.28
     },
     "EuroCup": {
-      "total": 126,
-      "completed": 126,
-      "successful": 66,
+      "total": 128,
+      "completed": 128,
+      "successful": 68,
       "failed": 60,
       "push": 0,
-      "successRate": 52.38,
-      "averageError": 18.88
+      "successRate": 53.12,
+      "averageError": 13.6
     }
   },
   "predictionTypes": {
     "ÜST": {
-      "total": 499,
-      "completed": 499,
-      "successful": 250,
-      "failed": 249,
+      "total": 500,
+      "completed": 500,
+      "successful": 252,
+      "failed": 248,
       "push": 0,
-      "successRate": 50.1,
-      "averageError": 15.53
+      "successRate": 50.4,
+      "averageError": 14.9
     },
     "None": {
       "total": 54,
@@ -64,24 +64,24 @@
       "averageError": 13.23
     },
     "ALT": {
-      "total": 111,
-      "completed": 111,
+      "total": 112,
+      "completed": 112,
       "successful": 63,
-      "failed": 48,
+      "failed": 49,
       "push": 0,
-      "successRate": 56.76,
-      "averageError": 19.1
+      "successRate": 56.25,
+      "averageError": 15.89
     }
   },
   "lineRanges": {
     "160-179": {
-      "total": 206,
-      "completed": 206,
-      "successful": 101,
+      "total": 208,
+      "completed": 208,
+      "successful": 103,
       "failed": 105,
       "push": 0,
-      "successRate": 49.03,
-      "averageError": 17.14
+      "successRate": 49.52,
+      "averageError": 14.6
     },
     "140-159": {
       "total": 24,
@@ -90,7 +90,7 @@
       "failed": 10,
       "push": 0,
       "successRate": 58.33,
-      "averageError": 21.62
+      "averageError": 15.62
     },
     "180-199": {
       "total": 37,
@@ -130,82 +130,6 @@
     "averageError": 0.0
   },
   "biggestErrors": [
-    {
-      "id": "644357dc-ee1d-49bf-b287-8d907f4d2ad1",
-      "league": "EuroCup",
-      "season": "U2026",
-      "date": "2026-12-09",
-      "home": null,
-      "away": null,
-      "prediction": "ALT",
-      "line": 178.68,
-      "expectedTotal": 178.16,
-      "homeScore": 0,
-      "awayScore": 0,
-      "actualTotal": 0,
-      "difference": -178.68,
-      "absoluteError": 178.68,
-      "actualResult": "Alt",
-      "status": "Başarılı",
-      "success": true
-    },
-    {
-      "id": "8527d32b-af1c-499e-86a9-3bfc097ccc4f",
-      "league": "EuroCup",
-      "season": "U2026",
-      "date": "2026-12-09",
-      "home": null,
-      "away": null,
-      "prediction": "ALT",
-      "line": 176.32,
-      "expectedTotal": 175.72,
-      "homeScore": 0,
-      "awayScore": 0,
-      "actualTotal": 0,
-      "difference": -176.32,
-      "absoluteError": 176.32,
-      "actualResult": "Alt",
-      "status": "Başarılı",
-      "success": true
-    },
-    {
-      "id": "b8fdefc3-04c7-4df6-89ef-e63b7eaa860a",
-      "league": "EuroCup",
-      "season": "U2026",
-      "date": "2026-12-09",
-      "home": null,
-      "away": null,
-      "prediction": "ÜST",
-      "line": 163.62,
-      "expectedTotal": 172.63,
-      "homeScore": 0,
-      "awayScore": 0,
-      "actualTotal": 0,
-      "difference": -163.62,
-      "absoluteError": 163.62,
-      "actualResult": "Alt",
-      "status": "Başarısız",
-      "success": false
-    },
-    {
-      "id": "e36bad75-6ee5-41ba-bea6-d6f2d712c872",
-      "league": "EuroCup",
-      "season": "U2026",
-      "date": "2026-12-09",
-      "home": null,
-      "away": null,
-      "prediction": "ÜST",
-      "line": 157.49,
-      "expectedTotal": 159.63,
-      "homeScore": 0,
-      "awayScore": 0,
-      "actualTotal": 0,
-      "difference": -157.49,
-      "absoluteError": 157.49,
-      "actualResult": "Alt",
-      "status": "Başarısız",
-      "success": false
-    },
     {
       "id": "401910032",
       "league": "NBA",
@@ -509,6 +433,82 @@
       "actualResult": "Alt",
       "status": "Başarısız",
       "success": false
+    },
+    {
+      "id": "401909277",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-10-30",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 218.66,
+      "expectedTotal": 220.3,
+      "homeScore": 95,
+      "awayScore": 79,
+      "actualTotal": 174,
+      "difference": -44.66,
+      "absoluteError": 44.66,
+      "actualResult": "Alt",
+      "status": "Başarısız",
+      "success": false
+    },
+    {
+      "id": "401909892",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-10-29",
+      "home": null,
+      "away": null,
+      "prediction": "ALT",
+      "line": 233.39,
+      "expectedTotal": 229.98,
+      "homeScore": 87,
+      "awayScore": 103,
+      "actualTotal": 190,
+      "difference": -43.39,
+      "absoluteError": 43.39,
+      "actualResult": "Alt",
+      "status": "Başarılı",
+      "success": true
+    },
+    {
+      "id": "1cab23cd-f013-4185-906f-32be3bbf3804",
+      "league": "EuroCup",
+      "season": "U2026",
+      "date": "2026-11-10",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 177.1,
+      "expectedTotal": 178.0,
+      "homeScore": 66,
+      "awayScore": 68,
+      "actualTotal": 134,
+      "difference": -43.1,
+      "absoluteError": 43.1,
+      "actualResult": "Alt",
+      "status": "Başarısız",
+      "success": false
+    },
+    {
+      "id": "401909322",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-11-26",
+      "home": null,
+      "away": null,
+      "prediction": "ALT",
+      "line": 243.79,
+      "expectedTotal": 236.88,
+      "homeScore": 97,
+      "awayScore": 104,
+      "actualTotal": 201,
+      "difference": -42.79,
+      "absoluteError": 42.79,
+      "actualResult": "Alt",
+      "status": "Başarılı",
+      "success": true
     }
   ],
   "closestPredictions": [
@@ -760,6 +760,25 @@
       "success": false
     },
     {
+      "id": "b8fdefc3-04c7-4df6-89ef-e63b7eaa860a",
+      "league": "EuroCup",
+      "season": "U2026",
+      "date": "2026-12-09",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 163.62,
+      "expectedTotal": 172.63,
+      "homeScore": 91,
+      "awayScore": 73,
+      "actualTotal": 164,
+      "difference": 0.38,
+      "absoluteError": 0.38,
+      "actualResult": "Üst",
+      "status": "Başarılı",
+      "success": true
+    },
+    {
       "id": "c5e51282-15a7-4225-96c6-ac3553eddc6e",
       "league": "EuroCup",
       "season": "U2026",
@@ -872,25 +891,6 @@
       "actualResult": "Alt",
       "status": "Başarılı",
       "success": true
-    },
-    {
-      "id": "401909329",
-      "league": "NBA",
-      "season": "2026",
-      "date": "2026-11-28",
-      "home": null,
-      "away": null,
-      "prediction": "ÜST",
-      "line": 224.59,
-      "expectedTotal": 228.73,
-      "homeScore": 124,
-      "awayScore": 100,
-      "actualTotal": 224,
-      "difference": -0.59,
-      "absoluteError": 0.59,
-      "actualResult": "Alt",
-      "status": "Başarısız",
-      "success": false
     }
   ],
   "completedMatches": [
@@ -13444,14 +13444,14 @@
       "prediction": "ÜST",
       "line": 163.62,
       "expectedTotal": 172.63,
-      "homeScore": 0,
-      "awayScore": 0,
-      "actualTotal": 0,
-      "difference": -163.62,
-      "absoluteError": 163.62,
-      "actualResult": "Alt",
-      "status": "Başarısız",
-      "success": false
+      "homeScore": 91,
+      "awayScore": 73,
+      "actualTotal": 164,
+      "difference": 0.38,
+      "absoluteError": 0.38,
+      "actualResult": "Üst",
+      "status": "Başarılı",
+      "success": true
     },
     {
       "id": "e36bad75-6ee5-41ba-bea6-d6f2d712c872",
@@ -13463,11 +13463,11 @@
       "prediction": "ÜST",
       "line": 157.49,
       "expectedTotal": 159.63,
-      "homeScore": 0,
-      "awayScore": 0,
-      "actualTotal": 0,
-      "difference": -157.49,
-      "absoluteError": 157.49,
+      "homeScore": 85,
+      "awayScore": 59,
+      "actualTotal": 144,
+      "difference": -13.49,
+      "absoluteError": 13.49,
       "actualResult": "Alt",
       "status": "Başarısız",
       "success": false
@@ -13482,14 +13482,14 @@
       "prediction": "ALT",
       "line": 178.68,
       "expectedTotal": 178.16,
-      "homeScore": 0,
-      "awayScore": 0,
-      "actualTotal": 0,
-      "difference": -178.68,
-      "absoluteError": 178.68,
-      "actualResult": "Alt",
-      "status": "Başarılı",
-      "success": true
+      "homeScore": 103,
+      "awayScore": 85,
+      "actualTotal": 188,
+      "difference": 9.32,
+      "absoluteError": 9.32,
+      "actualResult": "Üst",
+      "status": "Başarısız",
+      "success": false
     },
     {
       "id": "8527d32b-af1c-499e-86a9-3bfc097ccc4f",
@@ -13501,12 +13501,50 @@
       "prediction": "ALT",
       "line": 176.32,
       "expectedTotal": 175.72,
-      "homeScore": 0,
-      "awayScore": 0,
-      "actualTotal": 0,
-      "difference": -176.32,
-      "absoluteError": 176.32,
+      "homeScore": 100,
+      "awayScore": 74,
+      "actualTotal": 174,
+      "difference": -2.32,
+      "absoluteError": 2.32,
       "actualResult": "Alt",
+      "status": "Başarılı",
+      "success": true
+    },
+    {
+      "id": "1fa5004d-71f1-43a3-8f75-7270b27273f0",
+      "league": "EuroCup",
+      "season": "U2026",
+      "date": "2026-12-09",
+      "home": null,
+      "away": null,
+      "prediction": "ALT",
+      "line": 174.75,
+      "expectedTotal": 171.44,
+      "homeScore": 97,
+      "awayScore": 75,
+      "actualTotal": 172,
+      "difference": -2.75,
+      "absoluteError": 2.75,
+      "actualResult": "Alt",
+      "status": "Başarılı",
+      "success": true
+    },
+    {
+      "id": "1c6e0b42-47b5-4de0-8464-3e5c93d24131",
+      "league": "EuroCup",
+      "season": "U2026",
+      "date": "2026-12-09",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 162.82,
+      "expectedTotal": 166.15,
+      "homeScore": 100,
+      "awayScore": 73,
+      "actualTotal": 173,
+      "difference": 10.18,
+      "absoluteError": 10.18,
+      "actualResult": "Üst",
       "status": "Başarılı",
       "success": true
     }
