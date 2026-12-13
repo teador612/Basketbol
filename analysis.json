@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:45:46.486178+00:00",
+  "updatedAt": "2026-12-13T12:13:41.690991+00:00",
   "settings": {
     "mainMarket": "Maç Toplam Alt/Üst",
     "analysisPurpose": "Mevcut ana tahminlerin başarı ve hata analizi",
@@ -7,13 +7,13 @@
     "secondaryMarketsExcluded": true
   },
   "overall": {
-    "total": 689,
-    "completed": 689,
-    "successful": 326,
-    "failed": 363,
+    "total": 697,
+    "completed": 697,
+    "successful": 333,
+    "failed": 364,
     "push": 0,
-    "successRate": 47.31,
-    "averageError": 14.94
+    "successRate": 47.78,
+    "averageError": 15.03
   },
   "leagues": {
     "EuroLeague": {
@@ -35,24 +35,24 @@
       "averageError": 13.6
     },
     "NBA": {
-      "total": 411,
-      "completed": 411,
-      "successful": 186,
-      "failed": 225,
+      "total": 419,
+      "completed": 419,
+      "successful": 193,
+      "failed": 226,
       "push": 0,
-      "successRate": 45.26,
-      "averageError": 15.19
+      "successRate": 46.06,
+      "averageError": 15.33
     }
   },
   "predictionTypes": {
     "ÜST": {
-      "total": 520,
-      "completed": 520,
-      "successful": 259,
-      "failed": 261,
+      "total": 526,
+      "completed": 526,
+      "successful": 264,
+      "failed": 262,
       "push": 0,
-      "successRate": 49.81,
-      "averageError": 14.85
+      "successRate": 50.19,
+      "averageError": 14.96
     },
     "None": {
       "total": 53,
@@ -64,13 +64,13 @@
       "averageError": 13.3
     },
     "ALT": {
-      "total": 116,
-      "completed": 116,
-      "successful": 67,
+      "total": 118,
+      "completed": 118,
+      "successful": 69,
       "failed": 49,
       "push": 0,
-      "successRate": 57.76,
-      "averageError": 16.09
+      "successRate": 58.47,
+      "averageError": 16.13
     }
   },
   "lineRanges": {
@@ -102,13 +102,13 @@
       "averageError": 12.56
     },
     "200+": {
-      "total": 411,
-      "completed": 411,
-      "successful": 186,
-      "failed": 225,
+      "total": 419,
+      "completed": 419,
+      "successful": 193,
+      "failed": 226,
       "push": 0,
-      "successRate": 45.26,
-      "averageError": 15.19
+      "successRate": 46.06,
+      "averageError": 15.33
     }
   },
   "over": {
@@ -13982,6 +13982,158 @@
       "difference": -45.9,
       "absoluteError": 45.9,
       "actualResult": "Alt",
+      "status": "Başarılı",
+      "success": true
+    },
+    {
+      "id": "401910090",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-12",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 217.05,
+      "expectedTotal": 221.11,
+      "homeScore": 136,
+      "awayScore": 103,
+      "actualTotal": 239,
+      "difference": 21.95,
+      "absoluteError": 21.95,
+      "actualResult": "Üst",
+      "status": "Başarılı",
+      "success": true
+    },
+    {
+      "id": "401910091",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-13",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 220.94,
+      "expectedTotal": 222.77,
+      "homeScore": 90,
+      "awayScore": 96,
+      "actualTotal": 186,
+      "difference": -34.94,
+      "absoluteError": 34.94,
+      "actualResult": "Alt",
+      "status": "Başarısız",
+      "success": false
+    },
+    {
+      "id": "401910092",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-13",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 209.3,
+      "expectedTotal": 216.83,
+      "homeScore": 100,
+      "awayScore": 118,
+      "actualTotal": 218,
+      "difference": 8.7,
+      "absoluteError": 8.7,
+      "actualResult": "Üst",
+      "status": "Başarılı",
+      "success": true
+    },
+    {
+      "id": "401910093",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-13",
+      "home": null,
+      "away": null,
+      "prediction": "ALT",
+      "line": 229.84,
+      "expectedTotal": 228.96,
+      "homeScore": 106,
+      "awayScore": 116,
+      "actualTotal": 222,
+      "difference": -7.84,
+      "absoluteError": 7.84,
+      "actualResult": "Alt",
+      "status": "Başarılı",
+      "success": true
+    },
+    {
+      "id": "401910094",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-13",
+      "home": null,
+      "away": null,
+      "prediction": "ALT",
+      "line": 230.6,
+      "expectedTotal": 228.89,
+      "homeScore": 104,
+      "awayScore": 98,
+      "actualTotal": 202,
+      "difference": -28.6,
+      "absoluteError": 28.6,
+      "actualResult": "Alt",
+      "status": "Başarılı",
+      "success": true
+    },
+    {
+      "id": "401910095",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-13",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 219.51,
+      "expectedTotal": 223.07,
+      "homeScore": 119,
+      "awayScore": 131,
+      "actualTotal": 250,
+      "difference": 30.49,
+      "absoluteError": 30.49,
+      "actualResult": "Üst",
+      "status": "Başarılı",
+      "success": true
+    },
+    {
+      "id": "401910096",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-13",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 230.13,
+      "expectedTotal": 231.03,
+      "homeScore": 123,
+      "awayScore": 137,
+      "actualTotal": 260,
+      "difference": 29.87,
+      "absoluteError": 29.87,
+      "actualResult": "Üst",
+      "status": "Başarılı",
+      "success": true
+    },
+    {
+      "id": "401910097",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-13",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 217.12,
+      "expectedTotal": 217.78,
+      "homeScore": 114,
+      "awayScore": 121,
+      "actualTotal": 235,
+      "difference": 17.88,
+      "absoluteError": 17.88,
+      "actualResult": "Üst",
       "status": "Başarılı",
       "success": true
     }
