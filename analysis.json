@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:53:21.153699+00:00",
+  "updatedAt": "2026-12-18T04:28:03.472268+00:00",
   "settings": {
     "mainMarket": "Maç Toplam Alt/Üst",
     "analysisPurpose": "Mevcut ana tahminlerin başarı ve hata analizi",
@@ -7,23 +7,23 @@
     "secondaryMarketsExcluded": true
   },
   "overall": {
-    "total": 759,
-    "completed": 759,
-    "successful": 362,
-    "failed": 397,
+    "total": 762,
+    "completed": 762,
+    "successful": 364,
+    "failed": 398,
     "push": 0,
-    "successRate": 47.69,
-    "averageError": 15.31
+    "successRate": 47.77,
+    "averageError": 15.09
   },
   "leagues": {
     "EuroLeague": {
       "total": 164,
       "completed": 164,
-      "successful": 78,
-      "failed": 86,
+      "successful": 79,
+      "failed": 85,
       "push": 0,
-      "successRate": 47.56,
-      "averageError": 16.59
+      "successRate": 48.17,
+      "averageError": 15.67
     },
     "EuroCup": {
       "total": 144,
@@ -35,53 +35,53 @@
       "averageError": 14.67
     },
     "NBA": {
-      "total": 451,
-      "completed": 451,
-      "successful": 210,
-      "failed": 241,
+      "total": 454,
+      "completed": 454,
+      "successful": 211,
+      "failed": 243,
       "push": 0,
-      "successRate": 46.56,
-      "averageError": 15.04
+      "successRate": 46.48,
+      "averageError": 15.01
     }
   },
   "predictionTypes": {
     "ÜST": {
       "total": 566,
       "completed": 566,
-      "successful": 287,
-      "failed": 279,
+      "successful": 288,
+      "failed": 278,
       "push": 0,
-      "successRate": 50.71,
-      "averageError": 15.3
+      "successRate": 50.88,
+      "averageError": 15.03
     },
     "None": {
-      "total": 61,
-      "completed": 61,
+      "total": 62,
+      "completed": 62,
       "successful": 0,
-      "failed": 61,
+      "failed": 62,
       "push": 0,
       "successRate": 0.0,
-      "averageError": 13.28
+      "averageError": 13.14
     },
     "ALT": {
-      "total": 132,
-      "completed": 132,
-      "successful": 75,
-      "failed": 57,
+      "total": 134,
+      "completed": 134,
+      "successful": 76,
+      "failed": 58,
       "push": 0,
-      "successRate": 56.82,
-      "averageError": 16.26
+      "successRate": 56.72,
+      "averageError": 16.2
     }
   },
   "lineRanges": {
     "160-179": {
       "total": 244,
       "completed": 244,
-      "successful": 118,
-      "failed": 126,
+      "successful": 119,
+      "failed": 125,
       "push": 0,
-      "successRate": 48.36,
-      "averageError": 16.13
+      "successRate": 48.77,
+      "averageError": 15.52
     },
     "140-159": {
       "total": 26,
@@ -102,13 +102,13 @@
       "averageError": 12.38
     },
     "200+": {
-      "total": 451,
-      "completed": 451,
-      "successful": 210,
-      "failed": 241,
+      "total": 454,
+      "completed": 454,
+      "successful": 211,
+      "failed": 243,
       "push": 0,
-      "successRate": 46.56,
-      "averageError": 15.04
+      "successRate": 46.48,
+      "averageError": 15.01
     }
   },
   "over": {
@@ -130,25 +130,6 @@
     "averageError": 0.0
   },
   "biggestErrors": [
-    {
-      "id": "19cd5535-c41b-4e55-8f38-015c136f7f29",
-      "league": "EuroLeague",
-      "season": "E2026",
-      "date": "2026-12-17",
-      "home": null,
-      "away": null,
-      "prediction": "ÜST",
-      "line": 179.25,
-      "expectedTotal": 180.27,
-      "homeScore": 0,
-      "awayScore": 0,
-      "actualTotal": 0,
-      "difference": -179.25,
-      "absoluteError": 179.25,
-      "actualResult": "Alt",
-      "status": "Başarısız",
-      "success": false
-    },
     {
       "id": "7b0233e7-d2e0-491a-9ee4-b889cab7d834",
       "league": "EuroCup",
@@ -506,6 +487,25 @@
       "actualTotal": 264,
       "difference": 45.31,
       "absoluteError": 45.31,
+      "actualResult": "Üst",
+      "status": "Başarısız",
+      "success": false
+    },
+    {
+      "id": "b903915e-b9a9-4fc2-9583-e2e7800df68c",
+      "league": "EuroLeague",
+      "season": "E2026",
+      "date": "2026-12-10",
+      "home": null,
+      "away": null,
+      "prediction": "ALT",
+      "line": 176.06,
+      "expectedTotal": 175.28,
+      "homeScore": 104,
+      "awayScore": 117,
+      "actualTotal": 221,
+      "difference": 44.94,
+      "absoluteError": 44.94,
       "actualResult": "Üst",
       "status": "Başarısız",
       "success": false
@@ -15306,12 +15306,69 @@
       "prediction": "ÜST",
       "line": 179.25,
       "expectedTotal": 180.27,
-      "homeScore": 0,
-      "awayScore": 0,
-      "actualTotal": 0,
-      "difference": -179.25,
-      "absoluteError": 179.25,
+      "homeScore": 107,
+      "awayScore": 101,
+      "actualTotal": 208,
+      "difference": 28.75,
+      "absoluteError": 28.75,
+      "actualResult": "Üst",
+      "status": "Başarılı",
+      "success": true
+    },
+    {
+      "id": "401910130",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-18",
+      "home": null,
+      "away": null,
+      "prediction": "ALT",
+      "line": 227.95,
+      "expectedTotal": 227.25,
+      "homeScore": 100,
+      "awayScore": 108,
+      "actualTotal": 208,
+      "difference": -19.95,
+      "absoluteError": 19.95,
       "actualResult": "Alt",
+      "status": "Başarılı",
+      "success": true
+    },
+    {
+      "id": "401910131",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-18",
+      "home": null,
+      "away": null,
+      "prediction": "None",
+      "line": 223.3,
+      "expectedTotal": 222.81,
+      "homeScore": 111,
+      "awayScore": 108,
+      "actualTotal": 219,
+      "difference": -4.3,
+      "absoluteError": 4.3,
+      "actualResult": "Alt",
+      "status": "Başarısız",
+      "success": false
+    },
+    {
+      "id": "401910132",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-18",
+      "home": null,
+      "away": null,
+      "prediction": "ALT",
+      "line": 232.27,
+      "expectedTotal": 228.64,
+      "homeScore": 115,
+      "awayScore": 122,
+      "actualTotal": 237,
+      "difference": 4.73,
+      "absoluteError": 4.73,
+      "actualResult": "Üst",
       "status": "Başarısız",
       "success": false
     }
