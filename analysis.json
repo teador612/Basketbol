@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:34:54.475668+00:00",
+  "updatedAt": "2026-12-29T14:43:10.561171+00:00",
   "settings": {
     "mainMarket": "Maç Toplam Alt/Üst",
     "analysisPurpose": "Mevcut ana tahminlerin başarı ve hata analizi",
@@ -7,13 +7,13 @@
     "secondaryMarketsExcluded": true
   },
   "overall": {
-    "total": 873,
-    "completed": 873,
+    "total": 877,
+    "completed": 877,
     "successful": 420,
-    "failed": 453,
+    "failed": 457,
     "push": 0,
-    "successRate": 48.11,
-    "averageError": 15.02
+    "successRate": 47.89,
+    "averageError": 15.01
   },
   "leagues": {
     "EuroLeague": {
@@ -35,33 +35,33 @@
       "averageError": 14.44
     },
     "NBA": {
-      "total": 533,
-      "completed": 533,
+      "total": 537,
+      "completed": 537,
       "successful": 251,
-      "failed": 282,
+      "failed": 286,
       "push": 0,
-      "successRate": 47.09,
-      "averageError": 14.9
+      "successRate": 46.74,
+      "averageError": 14.87
     }
   },
   "predictionTypes": {
     "ÜST": {
-      "total": 628,
-      "completed": 628,
+      "total": 631,
+      "completed": 631,
       "successful": 321,
-      "failed": 307,
+      "failed": 310,
       "push": 0,
-      "successRate": 51.11,
-      "averageError": 15.0
+      "successRate": 50.87,
+      "averageError": 14.96
     },
     "None": {
-      "total": 71,
-      "completed": 71,
+      "total": 72,
+      "completed": 72,
       "successful": 0,
-      "failed": 71,
+      "failed": 72,
       "push": 0,
       "successRate": 0.0,
-      "averageError": 12.72
+      "averageError": 12.9
     },
     "ALT": {
       "total": 174,
@@ -102,13 +102,13 @@
       "averageError": 12.83
     },
     "200+": {
-      "total": 533,
-      "completed": 533,
+      "total": 537,
+      "completed": 537,
       "successful": 251,
-      "failed": 282,
+      "failed": 286,
       "push": 0,
-      "successRate": 47.09,
-      "averageError": 14.9
+      "successRate": 46.74,
+      "averageError": 14.87
     }
   },
   "over": {
@@ -17477,6 +17477,82 @@
       "actualTotal": 208,
       "difference": -17.32,
       "absoluteError": 17.32,
+      "actualResult": "Alt",
+      "status": "Başarısız",
+      "success": false
+    },
+    {
+      "id": "401910207",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-29",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 212.43,
+      "expectedTotal": 220.04,
+      "homeScore": 108,
+      "awayScore": 95,
+      "actualTotal": 203,
+      "difference": -9.43,
+      "absoluteError": 9.43,
+      "actualResult": "Alt",
+      "status": "Başarısız",
+      "success": false
+    },
+    {
+      "id": "401910208",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-29",
+      "home": null,
+      "away": null,
+      "prediction": "None",
+      "line": 228.32,
+      "expectedTotal": 228.0,
+      "homeScore": 134,
+      "awayScore": 120,
+      "actualTotal": 254,
+      "difference": 25.68,
+      "absoluteError": 25.68,
+      "actualResult": "Üst",
+      "status": "Başarısız",
+      "success": false
+    },
+    {
+      "id": "401910209",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-29",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 219.86,
+      "expectedTotal": 229.07,
+      "homeScore": 110,
+      "awayScore": 107,
+      "actualTotal": 217,
+      "difference": -2.86,
+      "absoluteError": 2.86,
+      "actualResult": "Alt",
+      "status": "Başarısız",
+      "success": false
+    },
+    {
+      "id": "401910210",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-29",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 222.85,
+      "expectedTotal": 230.51,
+      "homeScore": 101,
+      "awayScore": 113,
+      "actualTotal": 214,
+      "difference": -8.85,
+      "absoluteError": 8.85,
       "actualResult": "Alt",
       "status": "Başarısız",
       "success": false
