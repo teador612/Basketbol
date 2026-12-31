@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:23:57.735174+00:00",
+  "updatedAt": "2026-12-31T05:30:02.718554+00:00",
   "settings": {
     "mainMarket": "Maç Toplam Alt/Üst",
     "analysisPurpose": "Mevcut ana tahminlerin başarı ve hata analizi",
@@ -7,13 +7,13 @@
     "secondaryMarketsExcluded": true
   },
   "overall": {
-    "total": 912,
-    "completed": 912,
-    "successful": 438,
-    "failed": 474,
+    "total": 917,
+    "completed": 917,
+    "successful": 439,
+    "failed": 478,
     "push": 0,
-    "successRate": 48.03,
-    "averageError": 14.99
+    "successRate": 47.87,
+    "averageError": 14.96
   },
   "leagues": {
     "EuroLeague": {
@@ -35,33 +35,33 @@
       "averageError": 14.32
     },
     "NBA": {
-      "total": 546,
-      "completed": 546,
-      "successful": 258,
-      "failed": 288,
+      "total": 551,
+      "completed": 551,
+      "successful": 259,
+      "failed": 292,
       "push": 0,
-      "successRate": 47.25,
-      "averageError": 14.93
+      "successRate": 47.01,
+      "averageError": 14.88
     }
   },
   "predictionTypes": {
     "ÜST": {
-      "total": 650,
-      "completed": 650,
-      "successful": 330,
-      "failed": 320,
+      "total": 654,
+      "completed": 654,
+      "successful": 331,
+      "failed": 323,
       "push": 0,
-      "successRate": 50.77,
-      "averageError": 14.96
+      "successRate": 50.61,
+      "averageError": 14.92
     },
     "None": {
-      "total": 76,
-      "completed": 76,
+      "total": 77,
+      "completed": 77,
       "successful": 0,
-      "failed": 76,
+      "failed": 77,
       "push": 0,
       "successRate": 0.0,
-      "averageError": 12.89
+      "averageError": 12.93
     },
     "ALT": {
       "total": 186,
@@ -102,13 +102,13 @@
       "averageError": 12.39
     },
     "200+": {
-      "total": 546,
-      "completed": 546,
-      "successful": 258,
-      "failed": 288,
+      "total": 551,
+      "completed": 551,
+      "successful": 259,
+      "failed": 292,
       "push": 0,
-      "successRate": 47.25,
-      "averageError": 14.93
+      "successRate": 47.01,
+      "averageError": 14.88
     }
   },
   "over": {
@@ -18218,6 +18218,101 @@
       "actualTotal": 153,
       "difference": -24.17,
       "absoluteError": 24.17,
+      "actualResult": "Alt",
+      "status": "Başarısız",
+      "success": false
+    },
+    {
+      "id": "401910220",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-31",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 215.46,
+      "expectedTotal": 221.5,
+      "homeScore": 115,
+      "awayScore": 97,
+      "actualTotal": 212,
+      "difference": -3.46,
+      "absoluteError": 3.46,
+      "actualResult": "Alt",
+      "status": "Başarısız",
+      "success": false
+    },
+    {
+      "id": "401910221",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-31",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 216.5,
+      "expectedTotal": 219.75,
+      "homeScore": 113,
+      "awayScore": 100,
+      "actualTotal": 213,
+      "difference": -3.5,
+      "absoluteError": 3.5,
+      "actualResult": "Alt",
+      "status": "Başarısız",
+      "success": false
+    },
+    {
+      "id": "401910222",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-31",
+      "home": null,
+      "away": null,
+      "prediction": "None",
+      "line": 231.59,
+      "expectedTotal": 231.69,
+      "homeScore": 100,
+      "awayScore": 115,
+      "actualTotal": 215,
+      "difference": -16.59,
+      "absoluteError": 16.59,
+      "actualResult": "Alt",
+      "status": "Başarısız",
+      "success": false
+    },
+    {
+      "id": "401910223",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-31",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 218.1,
+      "expectedTotal": 222.65,
+      "homeScore": 123,
+      "awayScore": 117,
+      "actualTotal": 240,
+      "difference": 21.9,
+      "absoluteError": 21.9,
+      "actualResult": "Üst",
+      "status": "Başarılı",
+      "success": true
+    },
+    {
+      "id": "401910224",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-31",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 227.83,
+      "expectedTotal": 230.67,
+      "homeScore": 111,
+      "awayScore": 115,
+      "actualTotal": 226,
+      "difference": -1.83,
+      "absoluteError": 1.83,
       "actualResult": "Alt",
       "status": "Başarısız",
       "success": false
