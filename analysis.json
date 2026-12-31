@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:30:02.718554+00:00",
+  "updatedAt": "2026-12-31T14:01:18.534310+00:00",
   "settings": {
     "mainMarket": "Maç Toplam Alt/Üst",
     "analysisPurpose": "Mevcut ana tahminlerin başarı ve hata analizi",
@@ -7,12 +7,12 @@
     "secondaryMarketsExcluded": true
   },
   "overall": {
-    "total": 917,
-    "completed": 917,
+    "total": 918,
+    "completed": 918,
     "successful": 439,
-    "failed": 478,
+    "failed": 479,
     "push": 0,
-    "successRate": 47.87,
+    "successRate": 47.82,
     "averageError": 14.96
   },
   "leagues": {
@@ -35,23 +35,23 @@
       "averageError": 14.32
     },
     "NBA": {
-      "total": 551,
-      "completed": 551,
+      "total": 552,
+      "completed": 552,
       "successful": 259,
-      "failed": 292,
+      "failed": 293,
       "push": 0,
-      "successRate": 47.01,
+      "successRate": 46.92,
       "averageError": 14.88
     }
   },
   "predictionTypes": {
     "ÜST": {
-      "total": 654,
-      "completed": 654,
+      "total": 655,
+      "completed": 655,
       "successful": 331,
-      "failed": 323,
+      "failed": 324,
       "push": 0,
-      "successRate": 50.61,
+      "successRate": 50.53,
       "averageError": 14.92
     },
     "None": {
@@ -102,12 +102,12 @@
       "averageError": 12.39
     },
     "200+": {
-      "total": 551,
-      "completed": 551,
+      "total": 552,
+      "completed": 552,
       "successful": 259,
-      "failed": 292,
+      "failed": 293,
       "push": 0,
-      "successRate": 47.01,
+      "successRate": 46.92,
       "averageError": 14.88
     }
   },
@@ -18313,6 +18313,25 @@
       "actualTotal": 226,
       "difference": -1.83,
       "absoluteError": 1.83,
+      "actualResult": "Alt",
+      "status": "Başarısız",
+      "success": false
+    },
+    {
+      "id": "401910225",
+      "league": "NBA",
+      "season": "2026",
+      "date": "2026-12-31",
+      "home": null,
+      "away": null,
+      "prediction": "ÜST",
+      "line": 223.88,
+      "expectedTotal": 229.44,
+      "homeScore": 106,
+      "awayScore": 105,
+      "actualTotal": 211,
+      "difference": -12.88,
+      "absoluteError": 12.88,
       "actualResult": "Alt",
       "status": "Başarısız",
       "success": false
