@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:41:53.249480+00:00",
+  "updatedAt": "2027-01-01T23:22:23.449088+00:00",
   "source": "predictions.json",
   "settings": {
     "mainMarket": "Maç Toplam Alt/Üst",
@@ -17054,8 +17054,8 @@
       "away": null,
       "prediction": "ÜST",
       "line": 216.34,
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 53,
+      "awayScore": 69,
       "actualTotal": null,
       "actualResult": null,
       "status": "not_played",
